@@ -1,0 +1,204 @@
+{
+  "profile_id": "customer_000",
+  "profile_type": "anonymized_test_fixture",
+  "created_at": "2026-12-10",
+  "base_display_currency": "EUR",
+  "fx_snapshot": {
+    "base_currency": "EUR",
+    "quote_currency": "UAH",
+    "quote_units_per_base": 49.0733,
+    "effective_date": "2026-12-10",
+    "source": "National Bank of Ukraine official exchange rate",
+    "purpose": "display_and_analytics_only"
+  },
+  "assumptions": {
+    "status": "active",
+    "status_is_fixture_assumption": true,
+    "next_payment_date": null,
+    "reminder_preferences": null,
+    "fx_fees_included": false,
+    "exact_billing_dates_provided": false
+  },
+  "subscriptions": [
+    {
+      "id": "google_one_5tb",
+      "name": "Google One 5 TB",
+      "amount_minor": 22499,
+      "currency": "UAH",
+      "billing_interval": "monthly",
+      "category": "cloud_storage",
+      "status": "active",
+      "next_payment_date": null
+    },
+    {
+      "id": "chesscom_gold",
+      "name": "Chess.com Gold",
+      "amount_minor": 84999,
+      "currency": "UAH",
+      "billing_interval": "yearly",
+      "category": "gaming",
+      "status": "active",
+      "next_payment_date": null
+    },
+    {
+      "id": "netflix",
+      "name": "Netflix",
+      "amount_minor": 499,
+      "currency": "EUR",
+      "billing_interval": "monthly",
+      "category": "streaming",
+      "status": "active",
+      "next_payment_date": null
+    },
+    {
+      "id": "openai",
+      "name": "OpenAI",
+      "amount_minor": 800,
+      "currency": "EUR",
+      "billing_interval": "monthly",
+      "category": "software_ai",
+      "status": "active",
+      "next_payment_date": null
+    },
+    {
+      "id": "youtube_family",
+      "name": "YouTube Family",
+      "amount_minor": 29900,
+      "currency": "UAH",
+      "billing_interval": "monthly",
+      "category": "streaming",
+      "status": "active",
+      "next_payment_date": null
+    },
+    {
+      "id": "kyivstar_mobile",
+      "name": "Kyivstar mobile",
+      "amount_minor": 30000,
+      "currency": "UAH",
+      "billing_interval": "monthly",
+      "category": "telecom",
+      "status": "active",
+      "next_payment_date": null
+    },
+    {
+      "id": "microsoft_game_pass",
+      "name": "Microsoft Game Pass",
+      "amount_minor": 23000,
+      "currency": "UAH",
+      "billing_interval": "monthly",
+      "category": "gaming",
+      "status": "active",
+      "next_payment_date": null
+    },
+    {
+      "id": "nvidia_geforce_now",
+      "name": "NVIDIA GeForce NOW",
+      "amount_minor": 45616,
+      "currency": "UAH",
+      "billing_interval": "monthly",
+      "category": "gaming_cloud",
+      "status": "active",
+      "next_payment_date": null
+    },
+    {
+      "id": "deutschlandticket",
+      "name": "Deutschlandticket",
+      "amount_minor": 6300,
+      "currency": "EUR",
+      "billing_interval": "monthly",
+      "category": "transport",
+      "status": "active",
+      "next_payment_date": null
+    },
+    {
+      "id": "telekom_mobile",
+      "name": "Telekom mobile",
+      "amount_minor": 5395,
+      "currency": "EUR",
+      "billing_interval": "monthly",
+      "category": "telecom",
+      "status": "active",
+      "next_payment_date": null
+    },
+    {
+      "id": "telekom_home_internet",
+      "name": "Telekom home internet",
+      "amount_minor": 4994,
+      "currency": "EUR",
+      "billing_interval": "monthly",
+      "category": "internet",
+      "status": "active",
+      "next_payment_date": null
+    },
+    {
+      "id": "hansemerkur_insurance",
+      "name": "HanseMerkur insurance",
+      "amount_minor": 3671,
+      "currency": "EUR",
+      "billing_interval": "monthly",
+      "category": "insurance",
+      "status": "active",
+      "next_payment_date": null
+    },
+    {
+      "id": "disney_plus",
+      "name": "Disney+",
+      "amount_minor": 699,
+      "currency": "EUR",
+      "billing_interval": "monthly",
+      "category": "streaming",
+      "status": "active",
+      "next_payment_date": null
+    },
+    {
+      "id": "prime_video",
+      "name": "Prime Video",
+      "amount_minor": 599,
+      "currency": "EUR",
+      "billing_interval": "monthly",
+      "category": "streaming",
+      "status": "active",
+      "next_payment_date": null
+    },
+    {
+      "id": "amazon_prime",
+      "name": "Amazon Prime",
+      "amount_minor": 899,
+      "currency": "EUR",
+      "billing_interval": "monthly",
+      "category": "membership",
+      "status": "active",
+      "next_payment_date": null
+    },
+    {
+      "id": "hbo_max",
+      "name": "HBO Max",
+      "amount_minor": 599,
+      "currency": "EUR",
+      "billing_interval": "monthly",
+      "category": "streaming",
+      "status": "active",
+      "next_payment_date": null
+    },
+    {
+      "id": "playstation_plus_extra",
+      "name": "PlayStation Plus Extra",
+      "amount_minor": 214900,
+      "currency": "UAH",
+      "billing_interval": "yearly",
+      "category": "gaming",
+      "status": "active",
+      "next_payment_date": null
+    }
+  ],
+  "summary": {
+    "eur_monthly_native_minor": 24455,
+    "uah_monthly_native_minor": 151015,
+    "uah_yearly_native_minor": 299899,
+    "uah_monthly_equivalent_minor": 176007,
+    "uah_monthly_equivalent_eur_minor": 3587,
+    "normalized_monthly_eur_minor": 28042,
+    "normalized_annual_eur_minor": 336499,
+    "note": "Normalized values are budget equivalents only; yearly subscriptions retain yearly billing intervals."
+  }
+}
